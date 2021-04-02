@@ -2,7 +2,7 @@
 
  ![cPanel Jobs Logo](https://jobs.cpanel.com/assets/images/logo.png)
 
-Started 20+ years ago out of Nick Koston's childhood home, cPanel has grown into a global leader in the control panel space. 
+Started 20+ years ago out of Nick Koston's childhood home, cPanel has since grown into a global leader in the control panel space. 
 
 At the core of cPanel's technology is Perl and without the amazing people who have helped us improve our product year over year, we wouldn't be the company we are today. Tomorrow presents an opportunity for an even brighter future and this is why we continue to seek out and hire the best Perl developers in the industry. 
 
