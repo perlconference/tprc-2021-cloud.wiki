@@ -16,6 +16,8 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 
 #### Tuesday 18:00 UTC
 
+* [[Perl bloggers|perl-bloggers]]
+
 #### Wednesday 18:00 UTC
 
 * Working at cPanel - John Syed.
