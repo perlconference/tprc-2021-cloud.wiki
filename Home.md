@@ -14,13 +14,13 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! 
 
-### Tuesday ---
+#### Tuesday 18:00 UTC
 
-### Wednesday
+#### Wednesday 18:00 UTC
 
 * Working at cPanel - John Syed.
 
-### Thursday
+#### Thursday 18:00 UTC
 
 
 ## Other
