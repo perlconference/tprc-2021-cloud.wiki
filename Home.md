@@ -32,6 +32,8 @@ We can discuss whatever seems relevant for delivering great products at a sustai
 
 #### Thursday 18:00 UTC
 
+* Raku documentation
+    * Discussing "compare and contrast" formats and "close alternative" candidates, and general volunteering. 
 
 ## Other
 
