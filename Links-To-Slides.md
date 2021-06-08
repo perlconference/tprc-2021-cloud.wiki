@@ -3,6 +3,7 @@
 ### Lightning talks
 
 - [My big year of GitHub actions](https://thibaultduponchelle.github.io/talk-tprcic-2021-my-big-year-of-github-actions)
+- [Open Food Facts, the Wikipedia for food products, powered by Perl! :)](https://docs.google.com/presentation/d/1YWe6tspDaHuTIpnEO4XamJ_Mtxja73KRg9j6L1viHdo/edit?usp=sharing) (Stéphane Gigandet)
 
 ### Day 1
 
