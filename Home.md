@@ -16,7 +16,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 
 #### Tuesday 18:00 UTC
 
-* [[Perl bloggers|perl-bloggers]] - Mark Gardner
+* [[Perl bloggers|perl-bloggers]] - Mark Gardner - [[Zoom|https://perlconference-us.zoom.us/j/98604655823]]
 * [[Mojolicious and mojo.js!|https://mojolicious.org]] - Joel Berger - [[Zoom|https://perlconference-us.zoom.us/j/98714984163]]
 * Agile Works Best When... - [[Brigham Johnson|https://twitter.com/agilebj]].
 We'll use this [[Google Meet|https://meet.google.com/gwm-gtqc-guc]].
@@ -28,6 +28,7 @@ We can discuss whatever seems relevant for delivering great products at a sustai
 #### Wednesday 18:00 UTC
 
 * Working at cPanel - John Syed.
+    * Link: https://us02web.zoom.us/j/82325478465
 
 #### Thursday 18:00 UTC
 
