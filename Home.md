@@ -36,7 +36,7 @@ We can discuss whatever seems relevant for delivering great products at a sustai
 
 #### Thursday 18:00 UTC
 
-* Raku documentation
+* Raku documentation - [[Zoom|https://perlconference-us.zoom.us/j/99929357956]]
     * Discussing "compare and contrast" formats and "close alternative" candidates, and general volunteering. 
 * [[Perl for science: PDL, scientific computing, and data science|Perl-for-Science-BoF]] - Zakariyya Mughal
 
