@@ -31,7 +31,7 @@ We can discuss whatever seems relevant for delivering great products at a sustai
     * Come find out more about what it's like to work at cPanel.
 * Rust BOF - Dave Rolsky - [[Zoom|https://perlconference-us.zoom.us/j/95003516700]]
     * We can look at some Rust, talk about Rust features, whatever people want.
-* Raku BOF
+* Raku BOF - [[Zoom|https://perlconference-us.zoom.us/j/93875059188]]
 
 
 #### Thursday 18:00 UTC
