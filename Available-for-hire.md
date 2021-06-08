@@ -14,7 +14,7 @@ Though I do not have a full fledged programmer experience, I would love to work 
 
 I taught myself Perl at my first job after university. I code in Perl because I think it's the most fun(tm). It's been my tool of choice for almost 20 years.
 
-In my current position, I'm a software architect, mentor and senior developer. I help our team to improve our processes and tooling. We've gone from no separation between developers and production, to now having a professional support team with an escalation process, along with controlled development, testing and promotion processes. I've built and continue to maintain the several scripts, tools and libraries that support those processes.
+In my current position, I'm a software architect, mentor and senior developer. Our primary application is implemented in Perl, so I spend a lot of time creating solutions in Perl, but I also help our team to improve our processes and tooling. We've gone from no separation between developers and production, to now having a professional support team with an escalation process, along with controlled development, testing and promotion processes. I've built and continue to maintain the several scripts, tools and libraries that support those processes.
 
 I've developed technical documentation for our teams. That often ends up as processes and procedures for development and support. It also often ends up as training sessions which I frequently host for new and existing staff.
 
