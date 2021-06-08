@@ -6,4 +6,5 @@
 
 ### Day 1
 
+- [Exploring Text-Based Protocols](https://jberger.github.io/TextBasedProtocols/) (Joel Berger)
 - [Local dev setup for a complex app using docker-compose](https://domm.plix.at/talks/2021_cic_docker_compose/) (Thomas Klausner)
