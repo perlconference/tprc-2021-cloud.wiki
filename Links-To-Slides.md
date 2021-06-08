@@ -11,3 +11,4 @@
 - [Discoverability and Composability: Writing and ECS for Fun and Profit](https://jjatria.gitlab.io/discoverability-composability) (José Joaquín Atria)
 - [Local dev setup for a complex app using docker-compose](https://domm.plix.at/talks/docker_compose_for_complex_app.html) (Thomas Klausner)
 - [Raku syntax I miss in other languages](https://docs.google.com/presentation/d/1Id9l-X1rduMPh3T91kaplsb7663QUwsGECZ4x780TDA/edit#slide=id.p) (Leon Timmermans)
+- [Making Life Better With Software](https://files.antelope.net/index.php/s/E3pBiajs5bpfT4a) (Joelle Maslak)
