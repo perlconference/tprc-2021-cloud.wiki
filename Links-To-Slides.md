@@ -7,4 +7,5 @@
 ### Day 1
 
 - [Exploring Text-Based Protocols](https://jberger.github.io/TextBasedProtocols/) (Joel Berger)
+- [Discoverability and Composability: Writing and ECS for Fun and Profit](https://jjatria.gitlab.io/discoverability-composability) (José Joaquín Atria)
 - [Local dev setup for a complex app using docker-compose](https://domm.plix.at/talks/docker_compose_for_complex_app.html) (Thomas Klausner)
