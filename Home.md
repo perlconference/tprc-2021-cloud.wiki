@@ -17,7 +17,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 #### Tuesday 18:00 UTC
 
 * [[Perl bloggers|perl-bloggers]] - Mark Gardner
-* [[Mojolicious and mojo.js!|https://mojolicious.org]] - Joel Berger
+* [[Mojolicious and mojo.js!|https://mojolicious.org]] - Joel Berger - [[Zoom|https://perlconference-us.zoom.us/j/98714984163]]
 * Agile Works Best When... - [[Brigham Johnson|https://twitter.com/agilebj]].
 We'll use this [[Google Meet|https://meet.google.com/gwm-gtqc-guc]].
 The [[Agile Manifesto|https://en.wikipedia.org/wiki/Agile_software_development#The_Agile_Manifesto]] (http://agilemanifesto.org/) appeared 20 years ago.
