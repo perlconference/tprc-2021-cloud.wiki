@@ -37,7 +37,7 @@ We can discuss whatever seems relevant for delivering great products at a sustai
 
 * Raku documentation
     * Discussing "compare and contrast" formats and "close alternative" candidates, and general volunteering. 
-* [[Perl for science: PDL, scientific computing, and data science|perl4sci]] - Zakariyya Mughal
+* [[Perl for science: PDL, scientific computing, and data science|Perl-for-Science-BoF]] - Zakariyya Mughal
 
 ## Other
 
