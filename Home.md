@@ -31,6 +31,7 @@ We can discuss whatever seems relevant for delivering great products at a sustai
     * Link: https://us02web.zoom.us/j/82325478465
 * Rust BOF - Dave Rolsky - [[Zoom|https://perlconference-us.zoom.us/j/95003516700]]
     * We can look at some Rust, talk about Rust features, whatever people want.
+* Raku BOF
 
 
 #### Thursday 18:00 UTC
