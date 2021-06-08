@@ -29,6 +29,7 @@ We can discuss whatever seems relevant for delivering great products at a sustai
 
 * Working at cPanel - John Syed.
     * Link: https://us02web.zoom.us/j/82325478465
+* Rust BOF - Dave Rolsky -  - [[Zoom|https://perlconference-us.zoom.us/j/95003516700]]
 
 #### Thursday 18:00 UTC
 
