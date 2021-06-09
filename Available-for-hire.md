@@ -23,3 +23,13 @@ I'm interested in developing and maintaining scalable processes. I think that's 
 I live in Chicagoland, but I'm also quite comfortable with full-time remote work.
 
 If any of that makes it sound like I could be a valuable addition to your team, I'd love to hear from you. You can get in touch with me at brimickel@gmail.com.
+
+# Sébastien Feugère (smonff)
+
+Currently, I renovate a house near Normandy, do gardening and play the drums, but I might be interested to work with you someday. I used to be a web developer with heavy specialization in JavaScript and Modern Perl, but I also did a lot of servers maintenance at the IFOP polls and opinion company. 
+
+Very enthusiastic about learning new things and feeding my 9 years old cat.
+
+Some [code is available](https://codeberg.org/smonff).
+
+You can check my [detailed resume](https://hi.balik.network/fr/cv_sebastien_feugere_2020-06-12.pdf) (FR sorry) or a [light version on SO](https://stackoverflow.com/cv/sfeugere). Feel free to [contact me](https://hi.balik.network/fr/contact). 
