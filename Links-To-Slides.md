@@ -4,6 +4,7 @@
 
 - [My big year of GitHub actions](https://thibaultduponchelle.github.io/talk-tprcic-2021-my-big-year-of-github-actions) (Thibault Duponchelle)
 - [Open Food Facts, the Wikipedia for food products, powered by Perl! :)](https://docs.google.com/presentation/d/1YWe6tspDaHuTIpnEO4XamJ_Mtxja73KRg9j6L1viHdo/edit?usp=sharing) (Stéphane Gigandet)
+- [Blogging Outside the Bubble: How to raise your profile and promote Perl](https://phoenixtrap.com/wp-content/uploads/2021/06/Blogging-Outside-the-Bubble.pdf)
 
 ### Day 1
 
