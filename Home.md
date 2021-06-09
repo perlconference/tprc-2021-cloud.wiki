@@ -44,4 +44,4 @@ We can discuss whatever seems relevant for delivering great products at a sustai
 ## Other
 
 * [[Special Requests|special-requests]]
-
+* If anyone knows how to obtain the recorded Zoom chat-log from talks already given, could you please be so kind as to direct me to the one for my BlackJack21 talk (which I just gave)? I am eager to read it ASAP. Thanks!  -Pip
