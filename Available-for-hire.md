@@ -28,7 +28,7 @@ If any of that makes it sound like I could be a valuable addition to your team, 
 
 Currently, I renovate a house near Normandy, do gardening and play the drums, but I might be interested to work with you someday. I used to be a web developer with heavy specialization in JavaScript and Modern Perl, but I also did a lot of servers maintenance at the IFOP polls and opinion company. 
 
-Very enthusiastic about learning new things and feeding my 9 years old cat.
+Very enthusiastic about learning new things and feeding my 11 years old cat.
 
 Some [code is available](https://codeberg.org/smonff).
 
