@@ -9,4 +9,4 @@ Developed in Perl and utilizing the SCRUM methodology, cPanel is currently seeki
 
 # Stealth Perl Project
 
-See https://jobs.perl.org/job/21756
+See https://jobs.perl.org/job/21756 for details and to apply!
