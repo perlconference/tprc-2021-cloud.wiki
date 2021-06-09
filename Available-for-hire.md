@@ -28,7 +28,7 @@ If any of that makes it sound like I could be a valuable addition to your team, 
 
 Currently, I renovate a house near Normandy (FR), do gardening, feed my 11yo cat and play the drums, but I might be interested to work with you someday. I used to be a web developer with heavy specialization in JavaScript and Modern Perl, but I also did a lot of servers maintenance at the IFOP polls and opinion company and became a complete software engineer with strong system administration skills. 
 
-My favorite tasks in the recent years was using Perl, Mojolicious, DBIx::Class, CHI to help my colleagues accomplish their customers needs! APIs, robots, data processing, user interfaces and security measures. I really like to collaborate and the quality of my documentation is highly appreciated. I can also prepare a lot of paperwork around projects like architecture analyses or various reports (yes, I love this). 
+My favorite tasks in the recent years was using Perl, Mojolicious, DBIx::Class, CHI to help my colleagues accomplish their customers needs! APIs, web crawlers, process automation, data processing, user interfaces and security measures. I really like to collaborate and the quality of my documentation is highly appreciated. I can also prepare a lot of paperwork around projects like architecture analyses or various reports (yes, I love this). 
 
 Some [code is available](https://codeberg.org/smonff) and I have an [art project on CPAN](https://metacpan.org/pod/Art::World).
 
