@@ -6,3 +6,7 @@ Developed in Perl and utilizing the SCRUM methodology, cPanel is currently seeki
 
 ### Apply today by visiting [our website.](https://job.listings.cpanel.net/?utm_source=perlconf&utm_medium=referral&utm_campaign=perlspon2021)
 
+
+# Stealth Perl Project
+
+See https://jobs.perl.org/job/21756
