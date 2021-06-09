@@ -15,7 +15,7 @@
 - [Raku, the Big](https://speakerdeck.com/util/raku-the-big) (Bruce Gray)
 
 ### Day 2
-
+- [What to say when they tell you "Perl Sucks!!"](https://bit.ly/34Zp5mM) (Pritesh Ugrankar)
 ### Day 3
 
 - [Rummaging in the clOOset](https://www.slideshare.net/Ovid/rummaging-in-the-clooset) (Curtis "Ovid" Poe)
