@@ -16,6 +16,8 @@
 
 ### Day 2
 - [What to say when they tell you "Perl Sucks!!"](https://bit.ly/34Zp5mM) (Pritesh Ugrankar)
+- [The Irregularity of Regular Expressions](https://docs.google.com/presentation/d/1FnobaKiimC77wY2aoNbxaNKfcEpFB6hDSoPi3glfURE/edit) ([Jordan M. Adler](https://jmadler.dev))
+
 ### Day 3
 
 - [Rummaging in the clOOset](https://www.slideshare.net/Ovid/rummaging-in-the-clooset) (Curtis "Ovid" Poe)
