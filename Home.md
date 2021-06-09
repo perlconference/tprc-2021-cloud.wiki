@@ -33,12 +33,13 @@ We can discuss whatever seems relevant for delivering great products at a sustai
     * We can look at some Rust, talk about Rust features, whatever people want.
 * Raku BOF - [[Zoom|https://perlconference-us.zoom.us/j/93875059188]]
 
-
 #### Thursday 18:00 UTC
 
 * Raku documentation - [[Zoom|https://perlconference-us.zoom.us/j/99929357956]]
     * Discussing "compare and contrast" formats and "close alternative" candidates, and general volunteering. 
 * [[Perl for science: PDL, scientific computing, and data science|Perl-for-Science-BoF]] - Zakariyya Mughal - [[Zoom|https://perlconference-us.zoom.us/j/92787827237]]
+* P5P BOF - [[Zoom|https://perlconference-us.zoom.us/j/99279921069]]
+    * All the cool langs are doing BOFs. Why not Perl?
 
 ## Other
 
