@@ -26,10 +26,10 @@ If any of that makes it sound like I could be a valuable addition to your team, 
 
 # Sébastien Feugère (smonff)
 
-Currently, I renovate a house near Normandy, do gardening and play the drums, but I might be interested to work with you someday. I used to be a web developer with heavy specialization in JavaScript and Modern Perl, but I also did a lot of servers maintenance at the IFOP polls and opinion company. 
+Currently, I renovate a house near Normandy (FR), do gardening, feed my 11yo cat and play the drums, but I might be interested to work with you someday. I used to be a web developer with heavy specialization in JavaScript and Modern Perl, but I also did a lot of servers maintenance at the IFOP polls and opinion company and became a complete software engineer with strong system administration skills. 
 
-Very enthusiastic about learning new things and feeding my 11 years old cat.
+My favorite tasks in the recent years was using Perl, Mojolicious, DBIx::Class, CHI to help my colleagues accomplish their customers needs! APIs, robots, data processing, user interfaces and security measures. I really like to collaborate and the quality of my documentation is highly appreciated. I can also prepare a lot of paperwork around projects like architecture analyses or various reports (yes, I love this). 
 
-Some [code is available](https://codeberg.org/smonff).
+Some [code is available](https://codeberg.org/smonff) and I have an [art project on CPAN](https://metacpan.org/pod/Art::World).
 
 You can check my [detailed resume](https://hi.balik.network/fr/cv_sebastien_feugere_2020-06-12.pdf) (FR sorry) or a [light version on SO](https://stackoverflow.com/cv/sfeugere). Feel free to [contact me](https://hi.balik.network/fr/contact). 
