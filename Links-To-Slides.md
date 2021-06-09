@@ -13,6 +13,8 @@
 - [Raku syntax I miss in other languages](https://docs.google.com/presentation/d/1Id9l-X1rduMPh3T91kaplsb7663QUwsGECZ4x780TDA/edit#slide=id.p) (Leon Timmermans)
 - [Making Life Better With Software](https://files.antelope.net/index.php/s/E3pBiajs5bpfT4a) (Joelle Maslak)
 - [Raku, the Big](https://speakerdeck.com/util/raku-the-big) (Bruce Gray)
+- [Dist::Zilla and My Bundle](https://presentations.houseabsolute.com/dzil-and-my-bundle/) (Dave Rolsky)
+- [Generating Rust from C with Perl](https://presentations.houseabsolute.com/rust-from-c-with-perl/) (Dave Rolsky)
 
 ### Day 2
 - [What to say when they tell you "Perl Sucks!!"](https://bit.ly/34Zp5mM) (Pritesh Ugrankar)
