@@ -13,3 +13,9 @@
 - [Raku syntax I miss in other languages](https://docs.google.com/presentation/d/1Id9l-X1rduMPh3T91kaplsb7663QUwsGECZ4x780TDA/edit#slide=id.p) (Leon Timmermans)
 - [Making Life Better With Software](https://files.antelope.net/index.php/s/E3pBiajs5bpfT4a) (Joelle Maslak)
 - [Raku, the Big](https://speakerdeck.com/util/raku-the-big) (Bruce Gray)
+
+### Day 2
+
+### Day 3
+
+- [Rummaging in the clOOset](https://www.slideshare.net/Ovid/rummaging-in-the-clooset) (Curtis "Ovid" Poe)
