@@ -17,6 +17,10 @@
 - [Raku, the Big](https://speakerdeck.com/util/raku-the-big) (Bruce Gray)
 - [Dist::Zilla and My Bundle](https://presentations.houseabsolute.com/dzil-and-my-bundle/) (Dave Rolsky)
 - [Generating Rust from C with Perl](https://presentations.houseabsolute.com/rust-from-c-with-perl/) (Dave Rolsky)
+- perlimports or "Where Did That Symbol Come From?" (Olaf Alders)
+```sh
+curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perlimports/remark.html -o perlimports.html && open perlimports.html
+```
 
 ### Day 2
 - [What to say when they tell you "Perl Sucks!!"](https://bit.ly/34Zp5mM) (Pritesh Ugrankar)
