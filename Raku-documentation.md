@@ -8,5 +8,15 @@ Raku documentation
 
 Feel free to just show up, but if you want to add your name as a planned attendee, it might make the difference in attracting even more folks!
 
-* Bruce Gray
+(Actual attendees):
+* Bruce Gray (Organizer)
 * Deven Corzine
+* Daniel Sockwell
+* Vadim Belman
+* Brent Laabs
+* Colin Crane
+* Fernando Correa
+* raf
+* Salve J Nilsen
+* William Michels
+* Joseph Brenner
