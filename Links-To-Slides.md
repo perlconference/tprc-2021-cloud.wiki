@@ -11,7 +11,7 @@
 
 - [Exploring Text-Based Protocols](https://jberger.github.io/TextBasedProtocols/) (Joel Berger)
 - [Discoverability and Composability: Writing and ECS for Fun and Profit](https://jjatria.gitlab.io/discoverability-composability) (José Joaquín Atria)
-- [Local dev setup for a complex app using docker-compose](https://domm.plix.at/talks/docker_compose_for_complex_app.html) (Thomas Klausner)
+- [Local dev setup for a complex app using docker-compose](https://domm.plix.at/talks/docker_compose_for_complex_app.html) (Thomas Klausner, domm)
 - [Raku syntax I miss in other languages](https://docs.google.com/presentation/d/1Id9l-X1rduMPh3T91kaplsb7663QUwsGECZ4x780TDA/edit#slide=id.p) (Leon Timmermans)
 - [Making Life Better With Software](https://files.antelope.net/index.php/s/E3pBiajs5bpfT4a) (Joelle Maslak)
 - [Raku, the Big](https://speakerdeck.com/util/raku-the-big) (Bruce Gray)
@@ -36,3 +36,4 @@ curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perli
 - [Even You Can Release Perl](https://corion.net/talks/perl-dev-release/demystifying-perl-dev-releases.odp) ([Max Maischein](https://corion.net/talks/))
 - [Perl's Amazing Time Machine](https://docs.google.com/presentation/d/1wYXcf6ZmbG7o_OHmrfCMbVLGcYrahpaAjuJYR3_vePU/edit) (Paul Evans)
 - [Cross-platform native GUIs: {trade,pay}offs, {integra,distribu}tion](https://github.com/zmughal-biblio/talk-tprc2021cic-cross-platform-native-guis-20210610) ([Zaki Mughal](https://enetdown.org/))
+- [Koha, the free and open source library system](https://domm.plix.at/talks/koha.html) (Thomas Klausner, domm)
