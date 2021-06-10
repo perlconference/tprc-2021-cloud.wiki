@@ -34,3 +34,4 @@ curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perli
 - [Rummaging in the clOOset](https://www.slideshare.net/Ovid/rummaging-in-the-clooset) (Curtis "Ovid" Poe)
 - [Rescue and renew: how to get legacy open source projects unstuck](https://harihareswara.net/rescue-and-renew-perlconf-2021-slides.pdf) ([Sumana Harihareswara](https://changeset.nyc))
 - [Even You Can Release Perl](https://corion.net/talks/perl-dev-release/demystifying-perl-dev-releases.odp) ([Max Maischein](https://corion.net/talks/))
+- [Perl's Amazing Time Machine](https://docs.google.com/presentation/d/1wYXcf6ZmbG7o_OHmrfCMbVLGcYrahpaAjuJYR3_vePU/edit) (Paul Evans)
