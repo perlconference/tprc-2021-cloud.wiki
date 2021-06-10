@@ -6,6 +6,7 @@
 - [Open Food Facts, the Wikipedia for food products, powered by Perl! :)](https://docs.google.com/presentation/d/1YWe6tspDaHuTIpnEO4XamJ_Mtxja73KRg9j6L1viHdo/edit?usp=sharing) (Stéphane Gigandet)
 - [Blogging Outside the Bubble: How to raise your profile and promote Perl](https://phoenixtrap.com/2021/06/09/slides-from-blogging-outside-the-bubble-perl-talk/) ([Mark Gardner](https://phoenixtrap.com))
 - [Mistakes not to make in talk slides](https://docs.google.com/presentation/d/1y37BEUrSo_wnlTYwdYs9R7Mi5iYZWRsjZUCWm_pwoyA/edit?usp=sharing) (Paul Evans)
+- [Cryptographically agile password hashing with Crypt::Passphrase](https://docs.google.com/presentation/d/14Xe6ILSG7jgFWboNHpfasXhHYfxSSYVi7UJJmAYRyQQ/edit?usp=sharing)
 
 ### Day 1
 
