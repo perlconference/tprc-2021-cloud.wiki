@@ -33,3 +33,7 @@ My favorite tasks in the recent years was using Perl, Mojolicious, DBIx::Class, 
 Some [code is available](https://codeberg.org/smonff) and I have an [art project on CPAN](https://metacpan.org/pod/Art::World).
 
 You can check my [detailed resume](https://hi.balik.network/fr/cv_sebastien_feugere_2020-06-12.pdf) (FR sorry) or a [light version on SO](https://stackoverflow.com/cv/sfeugere). Feel free to [contact me](https://hi.balik.network/fr/contact). 
+
+# [PipStuart](https://github.com/pip)
+
+I am looking for any available Perl Programming work, regardless of however large or small, difficult or easy, long-term or short. Please consider me, for whatever I could possibly be a good fit for. Here is my [Resume](https://pip.bavl.org/res). Thanks very much and have a gr8 Day!  =) 
