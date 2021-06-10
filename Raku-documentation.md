@@ -9,3 +9,4 @@
 Feel free to just show up, but if you want to add your name as a planned attendee, it might make the difference in attracting even more folks!
 
 * Bruce Gray
+* Deven Corzine
