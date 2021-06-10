@@ -1,8 +1,8 @@
 Raku documentation
 
-    Discussing "compare and contrast" formats and "close alternative" candidates
-    General volunteering.
-    Getting started reading the docs, even if you don't want to volunteer.
+* Discussing "compare and contrast" formats and "close alternative" candidates
+* General volunteering.
+* Getting started reading the docs, even if you don't want to volunteer.
 
 [[Zoom link|https://perlconference-us.zoom.us/j/99929357956]]
 
