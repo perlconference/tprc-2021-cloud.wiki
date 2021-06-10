@@ -35,3 +35,4 @@ curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perli
 - [Rescue and renew: how to get legacy open source projects unstuck](https://harihareswara.net/rescue-and-renew-perlconf-2021-slides.pdf) ([Sumana Harihareswara](https://changeset.nyc))
 - [Even You Can Release Perl](https://corion.net/talks/perl-dev-release/demystifying-perl-dev-releases.odp) ([Max Maischein](https://corion.net/talks/))
 - [Perl's Amazing Time Machine](https://docs.google.com/presentation/d/1wYXcf6ZmbG7o_OHmrfCMbVLGcYrahpaAjuJYR3_vePU/edit) (Paul Evans)
+- [Cross-platform native GUIs: {trade,pay}offs, {integra,distribu}tion](https://github.com/zmughal-biblio/talk-tprc2021cic-cross-platform-native-guis-20210610) ([Zaki Mughal](https://enetdown.org/))
