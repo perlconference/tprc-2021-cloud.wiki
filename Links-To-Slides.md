@@ -27,3 +27,4 @@
 ### Day 3
 
 - [Rummaging in the clOOset](https://www.slideshare.net/Ovid/rummaging-in-the-clooset) (Curtis "Ovid" Poe)
+- [Rescue and renew: how to get legacy open source projects unstuck](https://harihareswara.net/rescue-and-renew-perlconf-2021-slides.pdf) ([Sumana Harihareswara](https://changeset.nyc))
