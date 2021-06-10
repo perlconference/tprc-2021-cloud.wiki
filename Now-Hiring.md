@@ -15,3 +15,8 @@ See https://jobs.perl.org/job/21756 for details and to apply!
 
 https://go.perceptyx.com/careers
 
+# CV-Library
+
+We are hiring Perl and Go developers. Come work with us!
+
+https://www.cv-library.co.uk/work-for-us/technology
