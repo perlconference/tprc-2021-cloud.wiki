@@ -3,12 +3,12 @@
 ### Lightning talks
 
 - [My big year of GitHub actions](https://thibaultduponchelle.github.io/talk-tprcic-2021-my-big-year-of-github-actions) (Thibault Duponchelle)
+- [TPF Summer Activities](https://docs.google.com/presentation/d/1K1Cvfyl73Agh988wP6UEb5rtibCx6eLZJ8uxseIU_yM/edit) (Makoto Nozaki, Jason McIntosh, Stéphane Gigandet)
 - [Open Food Facts, the Wikipedia for food products, powered by Perl! :)](https://docs.google.com/presentation/d/1YWe6tspDaHuTIpnEO4XamJ_Mtxja73KRg9j6L1viHdo/edit?usp=sharing) (Stéphane Gigandet)
 - [Blogging Outside the Bubble: How to raise your profile and promote Perl](https://phoenixtrap.com/2021/06/09/slides-from-blogging-outside-the-bubble-perl-talk/) ([Mark Gardner](https://phoenixtrap.com))
 - [Mistakes not to make in talk slides](https://docs.google.com/presentation/d/1y37BEUrSo_wnlTYwdYs9R7Mi5iYZWRsjZUCWm_pwoyA/edit?usp=sharing) (Paul Evans)
 - [Cryptographically agile password hashing with Crypt::Passphrase](https://docs.google.com/presentation/d/14Xe6ILSG7jgFWboNHpfasXhHYfxSSYVi7UJJmAYRyQQ/edit?usp=sharing) (Leon Timmermans)
 - [Perl is shiny – Contribute shiny perl code examples at shinyperl.com](https://shinyperl.com) (Nicolas Mendoza)
-- [TPF Summer Activities](https://docs.google.com/presentation/d/1K1Cvfyl73Agh988wP6UEb5rtibCx6eLZJ8uxseIU_yM/edit) (Makoto Nozaki, Jason McIntosh, Stéphane Gigandet)
 
 ### Day 1
 
