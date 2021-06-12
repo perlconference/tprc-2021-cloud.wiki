@@ -43,3 +43,4 @@ curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perli
 - [Perl's Amazing Time Machine](https://docs.google.com/presentation/d/1wYXcf6ZmbG7o_OHmrfCMbVLGcYrahpaAjuJYR3_vePU/edit) (Paul Evans)
 - [Cross-platform native GUIs: {trade,pay}offs, {integra,distribu}tion](https://github.com/zmughal-biblio/talk-tprc2021cic-cross-platform-native-guis-20210610) ([Zaki Mughal](https://enetdown.org/))
 - [Koha, the free and open source library system](https://domm.plix.at/talks/koha.html) (Thomas Klausner, domm)
+- [What support do Perl beginners need?](https://docs.google.com/presentation/d/17M3f2JMK-aW6sDNhflaBqYUX76fHmtTT78kQ1xDrNxA/edit?usp=sharing) (Andrew Solomon/TPF)
