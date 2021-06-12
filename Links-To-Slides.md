@@ -31,6 +31,8 @@ curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perli
 - [ElasticSearch Data Exploration in Your Terminal](https://speakerdeck.com/reyjrar/tpcic-2021-elasticsearch-exploration-in-your-terminal) ([Brad Lhotsky](https://edgeofsanity.net))
 - [Answering questions about CPAN that nobody asked](https://thibaultduponchelle.github.io/talk-tprcic-2021-answers-to-cpan-questions-that-nobody-asked/) (Thibault Duponchelle)
 - [What should I do to run a Plack application on a server?](https://e-choroba.eu/21-plack) (E. Choroba)
+- [Sequential Consistency & `perl` & Perl](https://github.com/oodler577/sequential-consistency-yapc-2021/blob/main/sequential%20consistency%20-%20YAPC%202021.pdf) (B. Estrade)
+
 
 ### Day 3
 
