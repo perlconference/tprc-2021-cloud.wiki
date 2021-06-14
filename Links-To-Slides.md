@@ -30,6 +30,7 @@ curl https://raw.githubusercontent.com/oalders/presentations/main/slides/6-perli
 - [What to say when they tell you "Perl Sucks!!"](https://bit.ly/34Zp5mM) (Pritesh Ugrankar)
 - [The Irregularity of Regular Expressions](https://docs.google.com/presentation/d/1FnobaKiimC77wY2aoNbxaNKfcEpFB6hDSoPi3glfURE/edit) ([Jordan M. Adler](https://jmadler.dev))
 - [ElasticSearch Data Exploration in Your Terminal](https://speakerdeck.com/reyjrar/tpcic-2021-elasticsearch-exploration-in-your-terminal) ([Brad Lhotsky](https://edgeofsanity.net))
+- [A tour of Perl's new documentation style guide](https://jmac.org/misc/tpc-2021.pdf) ([Jason McIntosh](https://jmac.org))
 - [Answering questions about CPAN that nobody asked](https://thibaultduponchelle.github.io/talk-tprcic-2021-answers-to-cpan-questions-that-nobody-asked/) (Thibault Duponchelle)
 - [What should I do to run a Plack application on a server?](https://e-choroba.eu/21-plack) (E. Choroba)
 - [Sequential Consistency & `perl` & Perl](https://github.com/oodler577/sequential-consistency-yapc-2021/blob/main/sequential%20consistency%20-%20YAPC%202021.pdf) (B. Estrade)
