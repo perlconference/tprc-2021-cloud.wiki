@@ -13,3 +13,15 @@ Whether you're new to Perl or a seasoned programmer, there's an opportunity for 
 cPanel is now part of the Webpros Group led by Jens Meggers. 
 
 To learn more about Webpros, click here: [Webpros.com](https://www.webpros.com)
+
+
+
+
+[Lumen](http://www.lumen.com)
+
+  ![Lumen Jobs Logo](https://cdn.phenompeople.com/CareerConnectResources/CENTGLOBAL/en_global/desktop/assets/images/v-1628528431759-header_logo.png)
+
+Work with Perl Remotely at Lumen!
+[Lead Operations Engineer - Work From Home](https://jobs.lumen.com/global/en/job/258336/Lead-Operations-Engineer-Work-From-Home)
+
+
